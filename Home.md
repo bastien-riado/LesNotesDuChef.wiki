@@ -3,4 +3,4 @@
 
 ### Summary
 
-* 
+* [Internationalization](https://github.com/bastien-riado/LesNotesDuChef/wiki/Internationalization)
