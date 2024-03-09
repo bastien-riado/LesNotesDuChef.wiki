@@ -3,3 +3,4 @@
 
 ### Summary
 * [Internationalization (handling multi-language app)](https://github.com/bastien-riado/LesNotesDuChef/wiki/Internationalization)
+* [Redux (global app state) ](https://github.com/bastien-riado/LesNotesDuChef/wiki/Redux)
