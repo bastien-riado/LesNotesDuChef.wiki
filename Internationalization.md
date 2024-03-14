@@ -11,6 +11,7 @@ To introduce a new piece of text in the application, this is pretty simple :
 * declare a const { t } = useTranslation(); from 'react-i18next'
 * write t('Key1.Key2.Key3...') that is the string value of the json file 
 * if you need to add a new string value, create a new key in the JSON file (keep a coherence in the JSON tree) and write the string to display
+* dont forget to add a 'TODO' on the new value to help translator find where they have to translate
 
 ***
 The JSON files are located in the 'src/assets/locales' path.
