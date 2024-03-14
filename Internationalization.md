@@ -3,16 +3,15 @@
 
 
 ***
-We are using the package i18next for the translation in our application. You can find the documentation here : https://react.i18next.com/
-Everything is already setup, you'll just need to follow the process.
+We are using the i18next package for translations in our application. You can find the documentation here: https://react.i18next.com/. Everything is already set up; you just need to follow the process.
 
 ***
-To introduce a new piece of text in the application, this is pretty simple :
-* declare a const { t } = useTranslation(); from 'react-i18next'
-* write t('Key1.Key2.Key3...') that is the string value of the json file 
-* if you need to add a new string value, create a new key in the JSON file (keep a coherence in the JSON tree) and write the string to display
-* dont forget to add a 'TODO' on the new value to help translator find where they have to translate
+To introduce a new piece of text into the application, the process is quite straightforward:
+
+Declare a constant { t } = useTranslation(); from 'react-i18next'.
+Write t('Key1.Key2.Key3...') to use the string value from the JSON file.
+If you need to add a new string value, create a new key in the JSON file (maintain coherence in the JSON structure) and write the string you want to display.
+Don't forget to add a 'TODO' comment to the new value to help translators identify where they need to translate.
 
 ***
-The JSON files are located in the 'src/assets/locales' path.
-You have to replace the `lang` with actual language like 'fr' or 'en' for example. 
+The JSON files are located in the 'src/assets/locales' directory. You need to replace 'lang' with the actual language code, such as 'fr' or 'en', for example.
